@@ -1,1 +1,1 @@
-Day 2 - Java Problem Solving
+Day 3 - Java Problem Solving
